@@ -1,0 +1,104 @@
+[
+  {
+    "id": "FF01",
+    "title": "Acc Free Fire 01 - Nick trắng thông tin",
+    "price": 120000,
+    "note": "Sẵn sàng đổi thông tin",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null
+  },
+  {
+    "id": "RBX01",
+    "title": "Acc Roblox 01 - Có sẵn tài nguyên",
+    "price": 85000,
+    "note": "Vào game ngay",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null
+  },
+  {
+    "id": "FF02",
+    "title": "sdfsdf",
+    "price": 206666,
+    "note": "fgsdfg",
+    "secret": "dfsdfre",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null
+  },
+  {
+    "id": "FREE FIRE",
+    "title": "rocksapika",
+    "price": 80000,
+    "note": "phương thức đăng nhập:google",
+    "secret": "alidf",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null,
+    "payment": {
+      "method": "Ngân hàng",
+      "bankName": "VietCapital Bank (BVBank)",
+      "bin": "970454",
+      "accountNumber": "0123456789",
+      "accountHolder": "NGUYEN VAN A",
+      "transferContent": "FREE FIRE 9019230563",
+      "updatedAt": 1796310186931
+    }
+  },
+  {
+    "id": "FREE FIRE VN",
+    "title": "acc random",
+    "price": 90000,
+    "note": "đăng nhập google",
+    "secret": "tên đăng nhập:dfwevffg@gmail.com",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null,
+    "payment": {
+      "method": "Ngân hàng",
+      "bankName": "VietCapital Bank (BVBank)",
+      "bin": "970454",
+      "accountNumber": "0123456789",
+      "accountHolder": "NGUYEN VAN A",
+      "transferContent": "FREE FIRE VN 9019230563",
+      "updatedAt": 1796310641684
+    }
+  },
+  {
+    "id": "ROBLOX",
+    "title": "blox fruits",
+    "price": 49000,
+    "note": "roblox tk, tên đăng nhập/passs",
+    "secret": "roccdfrhde/fdfswerwe",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null,
+    "payment": {
+      "method": "Ngân hàng",
+      "bankName": "VietCapital Bank (BVBank)",
+      "bin": "970454",
+      "accountNumber": "0123456789",
+      "accountHolder": "NGUYEN VAN A",
+      "transferContent": "ROBLOX 9019230563",
+      "updatedAt": 1796310936856
+    }
+  },
+  {
+    "id": "ĐỒ HỌA XI MĂNG",
+    "title": "free fire",
+    "price": 50000,
+    "note": "tải zachiver và làm theo web",
+    "secret": "fghey.com",
+    "status": "sold",
+    "reservedBy": null,
+    "reservedAt": null,
+    "payment": {
+      "method": "Thẻ cào",
+      "provider": "Garena",
+      "serial": "Wkjêowj",
+      "pin": "âoo",
+      "updatedAt": 1796311098342
+    }
+  }
+]
